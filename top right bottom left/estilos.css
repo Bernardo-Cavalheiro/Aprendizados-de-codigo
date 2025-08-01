@@ -1,0 +1,32 @@
+h1 {
+  background: blue;
+  width: 180px;
+  text-align: center;
+  padding-top: 50px;
+  padding-right: 90px;
+  padding-left: 90px;
+  padding-bottom: 50px;
+  padding: 50px 90px;
+  border-top: 40px solid black;
+  border-left: 30px solid black;
+  border-right: 30px solid black;
+  border-bottom: 40px solid black;
+  /* toda vez que for resumir o border, sera necessario a atribuicao de um border, seguido de um border-width */
+  border: black solid;
+  border-width: 40px 30px;
+
+  margin-top: 100px;
+  margin-right: 200px;
+  margin-bottom: 0px;
+  margin-left: 10px;
+  margin: 100px 200px 40px 10px;
+}
+p {
+  text-align: center;
+  font-size: 40px;
+  background: red;
+  padding: 50px 30px;
+  margin-top: 20px;
+  border: double black;
+  border-width: 60px 50px;
+}

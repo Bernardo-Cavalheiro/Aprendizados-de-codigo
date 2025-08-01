@@ -1,0 +1,19 @@
+div {
+  background: rgb(84, 129, 33);
+  border: 20px solid rgb(0, 0, 0);
+  width: 360px;
+  height: 180px;
+  padding: 45px;
+  margin: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+a {
+  color: rgb(6, 27, 61);
+  text-decoration: none;
+  font-size: 85px;
+}
+BODY {
+  background: rgb(175, 4, 33);
+}

@@ -1,0 +1,36 @@
+h1 {
+  text-align: center;
+}
+span {
+  color: #febe01;
+}
+p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #b2b2b2;
+}
+h2 {
+  background: #111;
+  color: white;
+  width: 600px;
+  padding: 30px;
+  margin: 60px;
+  border-radius: 4px;
+}
+body {
+  font-family: arial;
+}
+a {
+  background: #febe01;
+  width: 150px;
+  font-size: 20px;
+  color: #111;
+  padding: 10px;
+  border-radius: 4px;
+  text-decoration: none;
+}
+.grid {
+  grid-template-columns: 1fr 1fr;
+  display: grid;
+  
+}
